@@ -72,6 +72,10 @@ market-research/
 7. **Match Daily** চালু করুন (আরেকটা সোর্স এলে কাজে লাগবে, এখনও নিরাপদ)। ড্যাশবোর্ডে `/matches` পেজে কিউ দেখুন। বিস্তারিত: [docs/PHASE4.md](docs/PHASE4.md)
 8. ১৪ দিন ডেটা জমলে **Score Daily** চালান ও `spotcheck.md` দিয়ে স্কোর যাচাই করুন। বিস্তারিত: [docs/PHASE2.md](docs/PHASE2.md)
 
+## বর্তমান অবস্থা — ১৮ ডিসেম্বর ২০২৬
+
+নতুন category ও source integrations সম্পন্ন। তবে দীর্ঘমেয়াদি data collection এবং scoring calibration এখনো চলমান; পর্যাপ্ত বাস্তব ডেটা, collection window ও calibration report ছাড়া score-কে fully calibrated বা production-validated বলা যাবে না। বিস্তারিত ও ঐতিহাসিক phase notes: [progress.md](progress.md)।
+
 ## ফেজের অবস্থা
 
 | ফেজ | কাজ | অবস্থা |
